@@ -1,1 +1,1 @@
-[thoughtworks image](thoughtworks-image)
+[thoughtworks](thoughtworks-image)
